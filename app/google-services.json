@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677048073576",
+    "project_id": "grocelist-aec1f",
+    "storage_bucket": "grocelist-aec1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677048073576:android:0235cf0ee32452f53d2add",
+        "android_client_info": {
+          "package_name": "com.example.grocelist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7BoktyfpvHTs4VdQrPmAij9MXj5P-6jI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
