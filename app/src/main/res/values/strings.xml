@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">GroceList</string>
+    <string name="loginTitle">התחברות</string>
+    <string name="loginEmailEditText">אימייל</string>
+    <string name="loginPasswordEditText">סיסמה</string>
+    <string name="loginLoginButton">התחבר</string>
+    <string name="loginRegisterButton">צור משתמש</string>
 </resources>
