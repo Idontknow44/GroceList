@@ -24,12 +24,14 @@ public class GroceryListAdapter extends ArrayAdapter<GroceryList> {
         GroceryList groceryList = getItem(position);
 
         TextView tvRowTitle = convertView.findViewById(R.id.tvRowTitle);
-        TextView tvRowCategory = convertView.findViewById(R.id.tvRowCategory);
-        TextView tvRowMinutes = convertView.findViewById(R.id.tvRowMinutes);
+        TextView tvRowNum = convertView.findViewById(R.id.tvRowNum);
+        TextView tvRowExtraDetails = convertView.findViewById(R.id.tvRowExtraDetails);
+        TextView tvRowStore = convertView.findViewById(R.id.tvRowStore);
 
         tvRowTitle.setText(groceryList.getTitle());
-        tvRowCategory.setText(groceryList.getCategory());
-        tvRowMinutes.setText(groceryList.getMinutes() + " דק'");
+        tvRowNum.setText(groceryList.getNum());
+        tvRowExtraDetails.setText(groceryList.getExtraDetails());
+        tvRowStore.setText(groceryList.getExtraDetails());
 
         return convertView;
     }

@@ -7,34 +7,53 @@
     android:gravity="center_vertical"
     android:padding="12dp">
 
-    <LinearLayout
+    <EditText
+        android:id="@+id/tvRowStore"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
-        android:orientation="vertical">
+        android:textSize="18sp"
+        android:singleLine="true"
+        android:hint="חנות"
+        android:backgroundTint="@color/gray"
+        android:textDirection="rtl"
+        android:textAlignment="viewEnd"/>
 
-        <TextView
-            android:id="@+id/tvRowTitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            tools:text="שם המשימה" />
-
-        <TextView
-            android:id="@+id/tvRowCategory"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="14sp"
-            android:textColor="#757575"
-            tools:text="קטגוריה" />
-    </LinearLayout>
-
-    <TextView
-        android:id="@+id/tvRowMinutes"
-        android:layout_width="wrap_content"
+    <EditText
+        android:id="@+id/tvRowExtraDetails"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:textSize="16sp"
-        tools:text="30 דק'" />
+        android:layout_weight="1"
+        android:textSize="18sp"
+        android:singleLine="true"
+        android:hint="פרטים"
+        android:backgroundTint="@color/gray"
+        android:textDirection="rtl"
+        android:textAlignment="viewEnd"/>
+
+    <EditText
+        android:id="@+id/tvRowNum"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="18sp"
+        android:singleLine="true"
+        android:inputType="number"
+        android:hint="מספר"
+        android:backgroundTint="@color/gray"
+        android:textDirection="rtl"
+        android:textAlignment="viewEnd"/>
+
+    <EditText
+        android:id="@+id/tvRowTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="18sp"
+        android:singleLine="true"
+        android:hint="שם"
+        android:backgroundTint="@color/gray"
+        android:textDirection="rtl"
+        android:textAlignment="viewEnd"/>
 
 </LinearLayout>
